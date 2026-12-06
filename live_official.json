@@ -369,7 +369,7 @@
  },
  {
   "name": "仙居三千院酒店-烹饪间 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230155/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230161/index.m3u8",
   "type": 0,
   "group": "其他",
   "source": "F-zyoom",
@@ -441,7 +441,7 @@
  },
  {
   "name": "咪咕直播 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230250/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230248/index.m3u8",
   "type": 0,
   "group": "其他",
   "source": "F-zyoom",
@@ -545,7 +545,7 @@
  },
  {
   "name": "未知片段 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230772/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230769/index.m3u8",
   "type": 0,
   "group": "其他",
   "source": "F-zyoom",
@@ -793,7 +793,7 @@
  },
  {
   "name": "CGTN-英语新闻",
-  "url": "http://live.cgtn.com/1000/prog_index.m3u8",
+  "url": "http://live.cgtn.com/500/prog_index.m3u8",
   "type": 0,
   "group": "新闻",
   "source": "baocaien",
@@ -872,16 +872,16 @@
   "tier": "1"
  },
  {
-  "name": "东南卫视 480",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230464/index.m3u8",
+  "name": "东南卫视 576",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229068/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
   "tier": "1"
  },
  {
-  "name": "东方卫视 480",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221227939/index.m3u8",
+  "name": "东方卫视 576",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229350/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -944,8 +944,8 @@
   "tier": "1"
  },
  {
-  "name": "宁夏卫视 480",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230434/index.m3u8",
+  "name": "宁夏卫视 576",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229080/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -976,8 +976,8 @@
   "tier": "1"
  },
  {
-  "name": "广东卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229362/index.m3u8",
+  "name": "广东卫视 720",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229088/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -1120,8 +1120,8 @@
   "tier": "1"
  },
  {
-  "name": "湖南卫视 3M1080",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230206/index.m3u8",
+  "name": "湖南卫视 720",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228984/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
