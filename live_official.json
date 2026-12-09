@@ -33,7 +33,7 @@
  },
  {
   "name": "CCTV13",
-  "url": "https://live-play.cctvnews.cctv.com/cctv/merge_cctv13.m3u8",
+  "url": "https://live-play.cctvnews.cctv.com/cctv/merge_cctv13_mud.m3u8",
   "type": 0,
   "group": "央视频道",
   "source": "baocaien",
@@ -673,7 +673,7 @@
  },
  {
   "name": "直播 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230662/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230622/index.m3u8",
   "type": 0,
   "group": "其他",
   "source": "F-zyoom",
@@ -793,7 +793,7 @@
  },
  {
   "name": "CGTN-英语新闻",
-  "url": "http://live.cgtn.com/1000/prog_index.m3u8",
+  "url": "http://live.cgtn.com/500/prog_index.m3u8",
   "type": 0,
   "group": "新闻",
   "source": "baocaien",
@@ -928,8 +928,8 @@
   "tier": "1"
  },
  {
-  "name": "四川卫视 480",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230458/index.m3u8",
+  "name": "四川卫视 576",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229064/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -952,8 +952,8 @@
   "tier": "1"
  },
  {
-  "name": "安徽卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229301/index.m3u8",
+  "name": "安徽卫视 480",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230218/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
