@@ -1,59 +1,53 @@
 {
-  "run_at": "2026-12-10 10:09:37",
+  "run_at": "2026-12-11 11:23:43",
   "indexes": [
     {
       "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/url.json",
       "ok": true,
       "found": 18,
-      "elapsed_ms": 120
+      "elapsed_ms": 187
     },
     {
       "url": "https://github.com/hackyjso/TVbox/raw/main/jzy.txt",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 307
+      "elapsed_ms": 158
     },
     {
       "url": "https://raw.githubusercontent.com/FanchangWang/tvbox_config/main/dist/tvbox.json",
       "ok": true,
       "found": 8,
-      "elapsed_ms": 130
+      "elapsed_ms": 144
     },
     {
       "url": "http://www.饭太硬.net/tv",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 1447
+      "elapsed_ms": 497
     },
     {
       "url": "http://肥猫.net/",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 3507
+      "elapsed_ms": 4494
     },
     {
       "url": "http://tvbox.王二小放牛娃.top/",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 617
+      "elapsed_ms": 1278
     },
     {
       "url": "https://github.allproxy.dpdns.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 237
+      "elapsed_ms": 265
     },
     {
       "url": "https://我不是.摸鱼儿.top",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 1076
-    },
-    {
-      "url": "https://www.252035.xyz/z/FongMi.json",
-      "ok": true,
-      "found": 0,
-      "elapsed_ms": 760
+      "elapsed_ms": 879
     }
   ],
   "configs": [
@@ -61,150 +55,161 @@
       "url": "https://raw.githubusercontent.com/hd9211/maotv/main/maotv3.txt",
       "ok": true,
       "sites": 362,
-      "elapsed_ms": 165
+      "elapsed_ms": 198
     },
     {
       "url": "https://9280.kstore.vip/newwex.json",
       "ok": true,
       "sites": 97,
-      "elapsed_ms": 506
+      "elapsed_ms": 537
     },
     {
       "url": "https://9280.kstore.space/wex.json",
       "ok": true,
       "sites": 97,
-      "elapsed_ms": 533
+      "elapsed_ms": 476
     },
     {
       "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
       "ok": true,
       "sites": 151,
-      "elapsed_ms": 73
+      "elapsed_ms": 218
     },
     {
       "url": "https://9763.kstore.vip/aowu.json",
       "ok": true,
       "sites": 86,
-      "elapsed_ms": 424
+      "elapsed_ms": 645
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
       "ok": true,
       "sites": 77,
-      "elapsed_ms": 205
+      "elapsed_ms": 148
     },
     {
       "url": "https://szyyds.cn/tv/x.json",
       "ok": true,
       "sites": 62,
-      "elapsed_ms": 2586
+      "elapsed_ms": 1472
     },
     {
       "url": "http://home.jundie.top:81/top98.json",
       "ok": true,
       "sites": 24,
-      "elapsed_ms": 891
+      "elapsed_ms": 1430
     },
     {
       "url": "http://zhangqun1818.serv00.net/zq/api.json",
       "ok": true,
       "sites": 19,
-      "elapsed_ms": 676
+      "elapsed_ms": 423
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/0821.json",
       "ok": true,
       "sites": 86,
-      "elapsed_ms": 220
+      "elapsed_ms": 127
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/0825.json",
       "ok": true,
       "sites": 135,
-      "elapsed_ms": 91
+      "elapsed_ms": 283
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/0826.json",
       "ok": true,
       "sites": 51,
-      "elapsed_ms": 401
+      "elapsed_ms": 214
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/0827.json",
       "ok": true,
       "sites": 33,
-      "elapsed_ms": 106
+      "elapsed_ms": 91
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/js.json",
       "ok": true,
       "sites": 298,
-      "elapsed_ms": 301
+      "elapsed_ms": 136
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/XYQ.json",
       "ok": true,
       "sites": 48,
-      "elapsed_ms": 211
+      "elapsed_ms": 134
     },
     {
       "url": "https://github.com/yw88075/tvbox/raw/main/dr/js.json",
       "ok": true,
       "sites": 206,
-      "elapsed_ms": 168
+      "elapsed_ms": 117
     },
     {
       "url": "https://github.com/Dong-learn9/TVBox-zyjk/raw/main/tvbox2.json",
       "ok": true,
       "sites": 43,
-      "elapsed_ms": 175
+      "elapsed_ms": 112
     },
     {
       "url": "https://github.com/liu673cn/box/raw/main/m.json",
       "ok": true,
       "sites": 171,
-      "elapsed_ms": 344
+      "elapsed_ms": 107
     },
     {
       "url": "https://github.com/anaer/Meow/raw/main/meow.json",
       "ok": true,
       "sites": 77,
-      "elapsed_ms": 310
+      "elapsed_ms": 232
     },
     {
       "url": "https://github.allproxy.dpdns.org/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
       "ok": true,
       "sites": 48,
-      "elapsed_ms": 65
+      "elapsed_ms": 113
     },
     {
       "url": "https://www.252035.xyz/p/jsm.json",
       "ok": true,
       "sites": 6,
-      "elapsed_ms": 1884
+      "elapsed_ms": 19860
     },
     {
       "url": "https://raw.githubusercontent.com/hkuc/public/main/box/ai.json",
       "ok": true,
       "sites": 1,
-      "elapsed_ms": 118
+      "elapsed_ms": 127
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
       "ok": true,
       "sites": 0,
-      "elapsed_ms": 247,
+      "elapsed_ms": 143,
       "live": true
     },
     {
       "url": "https://ghfast.top/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
       "ok": true,
       "sites": 0,
-      "elapsed_ms": 351,
+      "elapsed_ms": 370,
       "live": true
     }
   ],
-  "failed": [],
+  "failed": [
+    {
+      "url": "http://rihou.cc:555/nzk/nzk0722.json",
+      "error": "<urlopen error [Errno -5] No address associated with hostname>",
+      "elapsed_ms": 105
+    },
+    {
+      "url": "https://www.252035.xyz/z/FongMi.json",
+      "error": "The read operation timed out",
+      "elapsed_ms": 11339
+    }
+  ],
   "summary": {
     "sites_raw": 2178,
     "sites_final": 800,
@@ -221,7 +226,7 @@
       "excluded_total": 7,
       "excluded_new": 0,
       "revived_ok": 0,
-      "revived_fail": 0
+      "revived_fail": 1
     }
   }
 }
