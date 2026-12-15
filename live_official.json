@@ -33,7 +33,7 @@
  },
  {
   "name": "CCTV13",
-  "url": "https://live-play.cctvnews.cctv.com/cctv/merge_cctv13.m3u8",
+  "url": "https://live-play.cctvnews.cctv.com/cctv/merge_cctv13_mud.m3u8",
   "type": 0,
   "group": "央视频道",
   "source": "baocaien",
@@ -113,7 +113,7 @@
  },
  {
   "name": "CCTV4中文国际",
-  "url": "https://hlszymgsplive.miguvideo.com:443/wd_r2/cctv/cctv4hd/600/index.m3u8?msisdn=5284dcbc-9f47-4fd4-8a77-4ac7729783a2&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20250506200031&Channel_ID=0131_10010001005&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=2409:893d:399e:3f5f:d311:3fb8:32ae:937c&SecurityKey=20250506200031&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-8.4.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgsph5&tid=h5&conFee=0&encrypt=b472be4e845e2e344a263fc1c9fa133e&sv=10000&ct=h5",
+  "url": "https://hlszymgsplive.miguvideo.com:443/wd_r2/cctv/cctv4hd/600/index.m3u8?msisdn=5284dcbc-9f47-4fd4-8a77-4ac7729783a2&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20250506200113&Channel_ID=0131_10010001005&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=117.136.92.152&SecurityKey=20250506200113&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-8.4.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgsph5&tid=h5&conFee=0&encrypt=1886950001893081f376e2a6d5d127b0&sv=10000&ct=h5",
   "type": 0,
   "group": "央视频道",
   "source": "rm_dream",
@@ -673,7 +673,7 @@
  },
  {
   "name": "直播 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230665/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230622/index.m3u8",
   "type": 0,
   "group": "其他",
   "source": "F-zyoom",
@@ -768,8 +768,8 @@
   "tier": "1"
  },
  {
-  "name": "芒果TV 8M1080",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230203/index.m3u8",
+  "name": "芒果TV 4M1080",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230235/index.m3u8",
   "type": 0,
   "group": "其他",
   "source": "F-zyoom",
@@ -793,7 +793,7 @@
  },
  {
   "name": "CGTN-英语新闻",
-  "url": "http://live.cgtn.com/500/prog_index.m3u8",
+  "url": "http://live.cgtn.com/1000/prog_index.m3u8",
   "type": 0,
   "group": "新闻",
   "source": "baocaien",
@@ -880,8 +880,8 @@
   "tier": "1"
  },
  {
-  "name": "东方卫视 480",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221227939/index.m3u8",
+  "name": "东方卫视 576",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229350/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -896,8 +896,8 @@
   "tier": "1"
  },
  {
-  "name": "内蒙古卫视 480",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230440/index.m3u8",
+  "name": "内蒙古卫视 576",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229043/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -976,8 +976,8 @@
   "tier": "1"
  },
  {
-  "name": "广东卫视 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229088/index.m3u8",
+  "name": "广东卫视 576",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229362/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -1072,8 +1072,8 @@
   "tier": "1"
  },
  {
-  "name": "河北卫视 480",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230427/index.m3u8",
+  "name": "河北卫视 576",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229071/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -1144,8 +1144,8 @@
   "tier": "1"
  },
  {
-  "name": "辽宁卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229368/index.m3u8",
+  "name": "辽宁卫视 720",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229112/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -1160,8 +1160,8 @@
   "tier": "1"
  },
  {
-  "name": "陕西卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229052/index.m3u8",
+  "name": "陕西卫视 480",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230433/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
