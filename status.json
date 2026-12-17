@@ -1,59 +1,53 @@
 {
-  "run_at": "2026-12-16 09:42:12",
+  "run_at": "2026-12-17 02:03:44",
   "indexes": [
     {
       "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/url.json",
       "ok": true,
       "found": 18,
-      "elapsed_ms": 169
+      "elapsed_ms": 82
     },
     {
       "url": "https://github.com/hackyjso/TVbox/raw/main/jzy.txt",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 166
+      "elapsed_ms": 85
     },
     {
       "url": "https://raw.githubusercontent.com/FanchangWang/tvbox_config/main/dist/tvbox.json",
       "ok": true,
       "found": 9,
-      "elapsed_ms": 135
+      "elapsed_ms": 79
     },
     {
       "url": "http://www.饭太硬.net/tv",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 705
-    },
-    {
-      "url": "http://肥猫.net/",
-      "ok": true,
-      "found": 0,
-      "elapsed_ms": 617
+      "elapsed_ms": 2030
     },
     {
       "url": "http://tvbox.王二小放牛娃.top/",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 910
+      "elapsed_ms": 707
     },
     {
       "url": "https://github.allproxy.dpdns.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 318
+      "elapsed_ms": 353
     },
     {
       "url": "https://我不是.摸鱼儿.top",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 1099
+      "elapsed_ms": 1159
     },
     {
       "url": "https://www.252035.xyz/z/FongMi.json",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 686
+      "elapsed_ms": 1992
     }
   ],
   "configs": [
@@ -61,157 +55,162 @@
       "url": "https://raw.githubusercontent.com/hd9211/maotv/main/maotv3.txt",
       "ok": true,
       "sites": 362,
-      "elapsed_ms": 252
+      "elapsed_ms": 153
     },
     {
       "url": "https://9280.kstore.vip/newwex.json",
       "ok": true,
       "sites": 97,
-      "elapsed_ms": 726
+      "elapsed_ms": 582
     },
     {
       "url": "https://9280.kstore.space/wex.json",
       "ok": true,
       "sites": 97,
-      "elapsed_ms": 714
+      "elapsed_ms": 517
     },
     {
       "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
       "ok": true,
       "sites": 151,
-      "elapsed_ms": 123
+      "elapsed_ms": 174
     },
     {
       "url": "https://9763.kstore.vip/aowu.json",
       "ok": true,
-      "sites": 87,
-      "elapsed_ms": 702
+      "sites": 88,
+      "elapsed_ms": 556
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
       "ok": true,
       "sites": 77,
-      "elapsed_ms": 161
+      "elapsed_ms": 115
     },
     {
       "url": "https://szyyds.cn/tv/x.json",
       "ok": true,
       "sites": 62,
-      "elapsed_ms": 3997
+      "elapsed_ms": 1586
     },
     {
       "url": "http://home.jundie.top:81/top98.json",
       "ok": true,
       "sites": 24,
-      "elapsed_ms": 1014
+      "elapsed_ms": 1116
     },
     {
       "url": "http://zhangqun1818.serv00.net/zq/api.json",
       "ok": true,
       "sites": 19,
-      "elapsed_ms": 382
+      "elapsed_ms": 448
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/0821.json",
       "ok": true,
       "sites": 86,
-      "elapsed_ms": 122
+      "elapsed_ms": 31
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/0825.json",
       "ok": true,
       "sites": 135,
-      "elapsed_ms": 106
+      "elapsed_ms": 70
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/0826.json",
       "ok": true,
       "sites": 51,
-      "elapsed_ms": 133
+      "elapsed_ms": 74
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/0827.json",
       "ok": true,
       "sites": 33,
-      "elapsed_ms": 68
+      "elapsed_ms": 54
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/js.json",
       "ok": true,
       "sites": 298,
-      "elapsed_ms": 126
+      "elapsed_ms": 35
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/XYQ.json",
       "ok": true,
       "sites": 48,
-      "elapsed_ms": 105
+      "elapsed_ms": 74
     },
     {
       "url": "https://github.com/yw88075/tvbox/raw/main/dr/js.json",
       "ok": true,
       "sites": 206,
-      "elapsed_ms": 119
+      "elapsed_ms": 69
     },
     {
       "url": "https://github.com/Dong-learn9/TVBox-zyjk/raw/main/tvbox2.json",
       "ok": true,
       "sites": 43,
-      "elapsed_ms": 139
+      "elapsed_ms": 92
     },
     {
       "url": "https://github.com/liu673cn/box/raw/main/m.json",
       "ok": true,
       "sites": 171,
-      "elapsed_ms": 126
+      "elapsed_ms": 67
     },
     {
       "url": "https://github.com/anaer/Meow/raw/main/meow.json",
       "ok": true,
       "sites": 77,
-      "elapsed_ms": 398
+      "elapsed_ms": 82
     },
     {
       "url": "https://github.allproxy.dpdns.org/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
       "ok": true,
       "sites": 48,
-      "elapsed_ms": 144
+      "elapsed_ms": 250
     },
     {
       "url": "https://6800.kstore.vip/fish.json",
       "ok": true,
       "sites": 101,
-      "elapsed_ms": 623
+      "elapsed_ms": 641
     },
     {
       "url": "https://www.252035.xyz/p/jsm.json",
       "ok": true,
       "sites": 6,
-      "elapsed_ms": 682
+      "elapsed_ms": 2512
     },
     {
       "url": "https://raw.githubusercontent.com/hkuc/public/main/box/ai.json",
       "ok": true,
       "sites": 1,
-      "elapsed_ms": 97
+      "elapsed_ms": 66
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
       "ok": true,
       "sites": 0,
-      "elapsed_ms": 131,
+      "elapsed_ms": 85,
       "live": true
     }
   ],
   "failed": [
     {
+      "url": "http://肥猫.net/",
+      "error": "timed out",
+      "elapsed_ms": 10140
+    },
+    {
       "url": "https://ghfast.top/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "elapsed_ms": 51
+      "elapsed_ms": 23
     }
   ],
   "summary": {
-    "sites_raw": 2280,
+    "sites_raw": 2281,
     "sites_final": 800,
     "parses_final": 85,
     "lives_final": 185,
@@ -219,7 +218,7 @@
     "dropped_jar": 306,
     "dropped_live": 11,
     "dropped_nsfw": 117,
-    "jar_injected": 342,
+    "jar_injected": 343,
     "blocklist_added": 0,
     "official_live_added": 149,
     "quality": {
