@@ -33,7 +33,7 @@
  },
  {
   "name": "CCTV13",
-  "url": "https://live-play.cctvnews.cctv.com/cctv/merge_cctv13_mud.m3u8",
+  "url": "https://live-play.cctvnews.cctv.com/cctv/merge_cctv13.m3u8",
   "type": 0,
   "group": "央视频道",
   "source": "baocaien",
@@ -441,7 +441,7 @@
  },
  {
   "name": "咪咕直播 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230250/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230248/index.m3u8",
   "type": 0,
   "group": "其他",
   "source": "F-zyoom",
@@ -545,7 +545,7 @@
  },
  {
   "name": "未知片段 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230772/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230769/index.m3u8",
   "type": 0,
   "group": "其他",
   "source": "F-zyoom",
@@ -673,7 +673,7 @@
  },
  {
   "name": "直播 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230665/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230622/index.m3u8",
   "type": 0,
   "group": "其他",
   "source": "F-zyoom",
@@ -721,7 +721,7 @@
  },
  {
   "name": "直播片段 V720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230721/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230718/index.m3u8",
   "type": 0,
   "group": "其他",
   "source": "F-zyoom",
@@ -761,7 +761,7 @@
  },
  {
   "name": "臻品烘焙面包坊-烘焙区 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230190/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230187/index.m3u8",
   "type": 0,
   "group": "其他",
   "source": "F-zyoom",
@@ -793,7 +793,7 @@
  },
  {
   "name": "CGTN-英语新闻",
-  "url": "http://live.cgtn.com/500/prog_index.m3u8",
+  "url": "http://live.cgtn.com/1000/prog_index.m3u8",
   "type": 0,
   "group": "新闻",
   "source": "baocaien",
@@ -952,8 +952,8 @@
   "tier": "1"
  },
  {
-  "name": "安徽卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229301/index.m3u8",
+  "name": "安徽卫视 480",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230218/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -968,8 +968,8 @@
   "tier": "1"
  },
  {
-  "name": "山西卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229074/index.m3u8",
+  "name": "山西卫视 480",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230421/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -1008,8 +1008,8 @@
   "tier": "1"
  },
  {
-  "name": "新疆卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229116/index.m3u8",
+  "name": "新疆卫视 480",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230439/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -1120,16 +1120,16 @@
   "tier": "1"
  },
  {
-  "name": "湖南卫视 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228852/index.m3u8",
+  "name": "湖南卫视 3M1080",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230206/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
   "tier": "1"
  },
  {
-  "name": "甘肃卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229077/index.m3u8",
+  "name": "甘肃卫视 480",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230443/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -1152,8 +1152,8 @@
   "tier": "1"
  },
  {
-  "name": "重庆卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229061/index.m3u8",
+  "name": "重庆卫视 480",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230436/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -1176,8 +1176,8 @@
   "tier": "1"
  },
  {
-  "name": "黑龙江卫视 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229104/index.m3u8",
+  "name": "黑龙江卫视 480",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228398/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
