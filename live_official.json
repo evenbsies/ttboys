@@ -673,7 +673,7 @@
  },
  {
   "name": "直播 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230622/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230662/index.m3u8",
   "type": 0,
   "group": "其他",
   "source": "F-zyoom",
@@ -721,7 +721,7 @@
  },
  {
   "name": "直播片段 V720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230718/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230721/index.m3u8",
   "type": 0,
   "group": "其他",
   "source": "F-zyoom",
@@ -841,7 +841,7 @@
  },
  {
   "name": "淮安新闻综合",
-  "url": "https://hlszymgsplive.miguvideo.com:443/wd_r2/jstv/haxinwenzonghe/600/index.m3u8?msisdn=5284dcbc-9f47-4fd4-8a77-4ac7729783a2&mdspid=&spid=699067&netType=0&sid=5500469363&pid=2028597139&timestamp=20250506200555&Channel_ID=0131_10010001005&ProgramID=639731826&ParentNodeID=-99&assertID=5500469363&client_ip=117.136.92.152&SecurityKey=20250506200555&promotionId=&mvid=5102012618&mcid=500020&playurlVersion=WX-A1-8.4.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgsph5&tid=h5&conFee=0&encrypt=749aaddf05680ed27885f2ca8d2c0490&sv=10000&ct=h5",
+  "url": "https://hlszymgsplive.miguvideo.com:443/wd_r2/jstv/haxinwenzonghe/600/index.m3u8?msisdn=5284dcbc-9f47-4fd4-8a77-4ac7729783a2&mdspid=&spid=699067&netType=0&sid=5500469363&pid=2028597139&timestamp=20250506200410&Channel_ID=0131_10010001005&ProgramID=639731826&ParentNodeID=-99&assertID=5500469363&client_ip=2409:893d:399e:3f5f:d311:3fb8:32ae:937c&SecurityKey=20250506200410&promotionId=&mvid=5102012618&mcid=500020&playurlVersion=WX-A1-8.4.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgsph5&tid=h5&conFee=0&encrypt=8c90e5873362c21a83dda64db32ecd54&sv=10000&ct=h5",
   "type": 0,
   "group": "新闻",
   "source": "rm_dream",
@@ -896,8 +896,8 @@
   "tier": "1"
  },
  {
-  "name": "内蒙古卫视 480",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230440/index.m3u8",
+  "name": "内蒙古卫视 576",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229043/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -928,8 +928,8 @@
   "tier": "1"
  },
  {
-  "name": "四川卫视 480",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230458/index.m3u8",
+  "name": "四川卫视 576",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229064/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -937,15 +937,15 @@
  },
  {
   "name": "天津卫视 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228905/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229359/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
   "tier": "1"
  },
  {
-  "name": "宁夏卫视 480",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230434/index.m3u8",
+  "name": "宁夏卫视 576",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229080/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -1104,8 +1104,8 @@
   "tier": "1"
  },
  {
-  "name": "深圳卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229356/index.m3u8",
+  "name": "深圳卫视 720",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229113/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -1152,8 +1152,8 @@
   "tier": "1"
  },
  {
-  "name": "重庆卫视 480",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230436/index.m3u8",
+  "name": "重庆卫视 576",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229061/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -1176,8 +1176,8 @@
   "tier": "1"
  },
  {
-  "name": "黑龙江卫视 480",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228398/index.m3u8",
+  "name": "黑龙江卫视 576",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229109/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
