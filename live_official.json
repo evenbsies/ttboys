@@ -33,7 +33,7 @@
  },
  {
   "name": "CCTV13",
-  "url": "https://live-play.cctvnews.cctv.com/cctv/merge_cctv13.m3u8",
+  "url": "https://live-play.cctvnews.cctv.com/cctv/merge_cctv13_mud.m3u8",
   "type": 0,
   "group": "央视频道",
   "source": "baocaien",
@@ -545,7 +545,7 @@
  },
  {
   "name": "未知片段 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230769/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230772/index.m3u8",
   "type": 0,
   "group": "其他",
   "source": "F-zyoom",
@@ -896,8 +896,8 @@
   "tier": "1"
  },
  {
-  "name": "内蒙古卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229043/index.m3u8",
+  "name": "内蒙古卫视 480",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230440/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -928,8 +928,8 @@
   "tier": "1"
  },
  {
-  "name": "四川卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229064/index.m3u8",
+  "name": "四川卫视 480",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230458/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -937,15 +937,15 @@
  },
  {
   "name": "天津卫视 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229359/index.m3u8",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228905/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
   "tier": "1"
  },
  {
-  "name": "宁夏卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229080/index.m3u8",
+  "name": "宁夏卫视 480",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230434/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -1104,8 +1104,8 @@
   "tier": "1"
  },
  {
-  "name": "深圳卫视 720",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229113/index.m3u8",
+  "name": "深圳卫视 576",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229356/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -1144,16 +1144,16 @@
   "tier": "1"
  },
  {
-  "name": "辽宁卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229368/index.m3u8",
+  "name": "辽宁卫视 720",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229112/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
   "tier": "1"
  },
  {
-  "name": "重庆卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229061/index.m3u8",
+  "name": "重庆卫视 480",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230436/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",
@@ -1176,8 +1176,8 @@
   "tier": "1"
  },
  {
-  "name": "黑龙江卫视 576",
-  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229109/index.m3u8",
+  "name": "黑龙江卫视 480",
+  "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228398/index.m3u8",
   "type": 0,
   "group": "卫视",
   "source": "F-zyoom",

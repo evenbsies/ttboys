@@ -8,7 +8,7 @@ http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229157/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV12社会与法
 https://hlszymgsplive.miguvideo.com:443/migu/kailu/20200324/cctv12hd/50/index.m3u8?msisdn=5284dcbc-9f47-4fd4-8a77-4ac7729783a2&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20250506200037&Channel_ID=0131_10010001005&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=2409:893d:399e:3f5f:d311:3fb8:32ae:937c&SecurityKey=20250506200037&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=WX-A1-8.4.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgsph5&tid=h5&conFee=0&encrypt=3d1fcdc62f734869e471cb274216b27f&sv=10000&ct=h5
 #EXTINF:-1 group-title="央视频道",CCTV13
-https://live-play.cctvnews.cctv.com/cctv/merge_cctv13.m3u8
+https://live-play.cctvnews.cctv.com/cctv/merge_cctv13_mud.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV13新闻
 https://hlszymgsplive.miguvideo.com:443/envivo_x/2018/SD/cctv13/1000/index.m3u8?msisdn=5284dcbc-9f47-4fd4-8a77-4ac7729783a2&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20250506200015&Channel_ID=0131_10010001005&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=2409:893d:399e:3f5f:d311:3fb8:32ae:937c&SecurityKey=20250506200015&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=WX-A1-8.4.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgsph5&tid=h5&conFee=0&encrypt=45b7eb8d7e14d540739eb542456f12e6&sv=10000&ct=h5
 #EXTINF:-1 group-title="央视频道",CCTV14少儿
@@ -136,7 +136,7 @@ https://hlszymgsplive.miguvideo.com:443/wd-virtuallive5100030975-75/index.m3u8?m
 #EXTINF:-1 group-title="其他",最强综艺趴
 https://hlszymgsplive.miguvideo.com:443/wd_r3/cctv/zuiqiangzongyi/600/index.m3u8?msisdn=5284dcbc-9f47-4fd4-8a77-4ac7729783a2&mdspid=&spid=699004&netType=0&sid=5500315654&pid=2028597139&timestamp=20250506200714&Channel_ID=0131_10010001005&ProgramID=629942228&ParentNodeID=-99&assertID=5500315654&client_ip=117.136.92.152&SecurityKey=20250506200714&promotionId=&mvid=5101034202&mcid=500020&playurlVersion=WX-A1-8.4.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgsph5&tid=h5&conFee=0&encrypt=e8c4c1789b635489b0e7791e66834f1e&sv=10000&ct=h5
 #EXTINF:-1 group-title="其他",未知片段 720
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230769/index.m3u8
+http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230772/index.m3u8
 #EXTINF:-1 group-title="其他",杭州4 720
 http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229377/index.m3u8
 #EXTINF:-1 group-title="其他",杭州少儿 720
@@ -223,20 +223,20 @@ http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230464/index.m3u8
 http://live.aikan.miguvideo.com/PLTV/88888888/224/3221227939/index.m3u8
 #EXTINF:-1 group-title="卫视",云南卫视 480
 http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230452/index.m3u8
-#EXTINF:-1 group-title="卫视",内蒙古卫视 576
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229043/index.m3u8
+#EXTINF:-1 group-title="卫视",内蒙古卫视 480
+http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230440/index.m3u8
 #EXTINF:-1 group-title="卫视",北京卫视 480
 http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230437/index.m3u8
 #EXTINF:-1 group-title="卫视",厦门卫视 480
 http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229184/index.m3u8
 #EXTINF:-1 group-title="卫视",吉林卫视
 https://hlszymgsplive.miguvideo.com:443/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=5284dcbc-9f47-4fd4-8a77-4ac7729783a2&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20250506200301&Channel_ID=0131_10010001005&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=117.136.92.152&SecurityKey=20250506200301&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-8.4.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgsph5&tid=h5&conFee=0&encrypt=96b6e2d6cb5640201fa0faf06c0ae64c&sv=10000&ct=h5
-#EXTINF:-1 group-title="卫视",四川卫视 576
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229064/index.m3u8
+#EXTINF:-1 group-title="卫视",四川卫视 480
+http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230458/index.m3u8
 #EXTINF:-1 group-title="卫视",天津卫视 720
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229359/index.m3u8
-#EXTINF:-1 group-title="卫视",宁夏卫视 576
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229080/index.m3u8
+http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228905/index.m3u8
+#EXTINF:-1 group-title="卫视",宁夏卫视 480
+http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230434/index.m3u8
 #EXTINF:-1 group-title="卫视",安徽卫视 480
 http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230218/index.m3u8
 #EXTINF:-1 group-title="卫视",山东卫视 480
@@ -275,8 +275,8 @@ https://hlszymgsplive.miguvideo.com:443/wd-henanwssd-600/index.m3u8?msisdn=5284d
 http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229352/index.m3u8
 #EXTINF:-1 group-title="卫视",海南卫视
 https://hlszymgsplive.miguvideo.com:443/envivo_x/SD/lvyou/711/index.m3u8?msisdn=5284dcbc-9f47-4fd4-8a77-4ac7729783a2&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20250506200317&Channel_ID=0131_10010001005&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=2409:893d:399e:3f5f:d311:3fb8:32ae:937c&SecurityKey=20250506200317&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-8.4.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgsph5&tid=h5&conFee=0&encrypt=617e78b59fef67737ddbb2d5d3068dae&sv=10000&ct=h5
-#EXTINF:-1 group-title="卫视",深圳卫视 720
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229113/index.m3u8
+#EXTINF:-1 group-title="卫视",深圳卫视 576
+http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229356/index.m3u8
 #EXTINF:-1 group-title="卫视",湖北卫视
 https://hlszymgsplive.miguvideo.com:443/wd_r2/2018/ocn/hubeiwshd/1000/index.m3u8?msisdn=5284dcbc-9f47-4fd4-8a77-4ac7729783a2&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20250506200258&Channel_ID=0131_10010001005&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=2409:893d:399e:3f5f:d311:3fb8:32ae:937c&SecurityKey=20250506200258&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-8.4.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgsph5&tid=h5&conFee=0&encrypt=37b3eb3c5ea297a565a4ab528ccb685e&sv=10000&ct=h5
 #EXTINF:-1 group-title="卫视",湖南卫视 3M1080
@@ -285,15 +285,15 @@ http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230206/index.m3u8
 http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230443/index.m3u8
 #EXTINF:-1 group-title="卫视",贵州卫视 480
 http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228123/index.m3u8
-#EXTINF:-1 group-title="卫视",辽宁卫视 576
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229368/index.m3u8
-#EXTINF:-1 group-title="卫视",重庆卫视 576
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229061/index.m3u8
+#EXTINF:-1 group-title="卫视",辽宁卫视 720
+http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229112/index.m3u8
+#EXTINF:-1 group-title="卫视",重庆卫视 480
+http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230436/index.m3u8
 #EXTINF:-1 group-title="卫视",陕西卫视 480
 http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230433/index.m3u8
 #EXTINF:-1 group-title="卫视",青海卫视
 https://hlszymgsplive.miguvideo.com:443/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=5284dcbc-9f47-4fd4-8a77-4ac7729783a2&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20250506200306&Channel_ID=0131_10010001005&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=2409:893d:399e:3f5f:d311:3fb8:32ae:937c&SecurityKey=20250506200306&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-8.4.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgsph5&tid=h5&conFee=0&encrypt=610c9657c2d5ab653de65b053e055ab3&sv=10000&ct=h5
-#EXTINF:-1 group-title="卫视",黑龙江卫视 576
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229109/index.m3u8
+#EXTINF:-1 group-title="卫视",黑龙江卫视 480
+http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228398/index.m3u8
 #EXTINF:-1 group-title="体育",咪咕24小时体育台
 https://hlszymgsplive.miguvideo.com:443/wd_r2/virtuallive/tysy201903/50/index.m3u8?msisdn=5284dcbc-9f47-4fd4-8a77-4ac7729783a2&mdspid=&spid=800033&netType=0&sid=5500751211&pid=2028597139&timestamp=20250506200100&Channel_ID=0131_10010001005&ProgramID=654102378&ParentNodeID=-99&assertID=5500751211&client_ip=117.136.92.152&SecurityKey=20250506200100&promotionId=&mvid=5102223687&mcid=500020&playurlVersion=WX-A1-8.4.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgsph5&tid=h5&conFee=0&encrypt=14e17dd2cd7d28fb315266824242124e&sv=10000&ct=h5
