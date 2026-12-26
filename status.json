@@ -1,59 +1,59 @@
 {
-  "run_at": "2026-12-25 02:10:02",
+  "run_at": "2026-12-26 02:02:07",
   "indexes": [
     {
       "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/url.json",
       "ok": true,
       "found": 18,
-      "elapsed_ms": 92
+      "elapsed_ms": 146
     },
     {
       "url": "https://github.com/hackyjso/TVbox/raw/main/jzy.txt",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 76
+      "elapsed_ms": 128
     },
     {
       "url": "https://raw.githubusercontent.com/FanchangWang/tvbox_config/main/dist/tvbox.json",
       "ok": true,
       "found": 9,
-      "elapsed_ms": 140
+      "elapsed_ms": 186
     },
     {
       "url": "http://www.饭太硬.net/tv",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 1459
+      "elapsed_ms": 480
     },
     {
       "url": "http://肥猫.net/",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 519
+      "elapsed_ms": 326
     },
     {
       "url": "http://tvbox.王二小放牛娃.top/",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 503
+      "elapsed_ms": 1225
     },
     {
       "url": "https://github.allproxy.dpdns.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 517
+      "elapsed_ms": 220
     },
     {
       "url": "https://我不是.摸鱼儿.top",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 2133
+      "elapsed_ms": 1159
     },
     {
       "url": "https://www.252035.xyz/z/FongMi.json",
       "ok": true,
       "found": 0,
-      "elapsed_ms": 700
+      "elapsed_ms": 1928
     }
   ],
   "configs": [
@@ -61,91 +61,85 @@
       "url": "https://raw.githubusercontent.com/hd9211/maotv/main/maotv3.txt",
       "ok": true,
       "sites": 362,
-      "elapsed_ms": 133
+      "elapsed_ms": 199
     },
     {
       "url": "https://9280.kstore.vip/newwex.json",
       "ok": true,
       "sites": 99,
-      "elapsed_ms": 700
+      "elapsed_ms": 542
     },
     {
       "url": "https://9280.kstore.space/wex.json",
       "ok": true,
       "sites": 99,
-      "elapsed_ms": 730
+      "elapsed_ms": 543
     },
     {
       "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
       "ok": true,
       "sites": 151,
-      "elapsed_ms": 162
+      "elapsed_ms": 114
     },
     {
       "url": "https://9763.kstore.vip/aowu.json",
       "ok": true,
       "sites": 88,
-      "elapsed_ms": 531
+      "elapsed_ms": 537
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
       "ok": true,
       "sites": 77,
-      "elapsed_ms": 244
+      "elapsed_ms": 129
     },
     {
       "url": "https://szyyds.cn/tv/x.json",
       "ok": true,
       "sites": 62,
-      "elapsed_ms": 1728
-    },
-    {
-      "url": "http://zhangqun1818.serv00.net/zq/api.json",
-      "ok": true,
-      "sites": 19,
-      "elapsed_ms": 519
+      "elapsed_ms": 3622
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/0821.json",
       "ok": true,
       "sites": 86,
-      "elapsed_ms": 92
+      "elapsed_ms": 93
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/0825.json",
       "ok": true,
       "sites": 135,
-      "elapsed_ms": 73
+      "elapsed_ms": 120
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/0826.json",
       "ok": true,
       "sites": 51,
-      "elapsed_ms": 78
+      "elapsed_ms": 128
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/0827.json",
       "ok": true,
       "sites": 33,
-      "elapsed_ms": 92
+      "elapsed_ms": 133
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/js.json",
       "ok": true,
       "sites": 298,
-      "elapsed_ms": 129
+      "elapsed_ms": 92
     },
     {
       "url": "https://github.com/gaotianliuyun/gao/raw/master/XYQ.json",
       "ok": true,
       "sites": 48,
-      "elapsed_ms": 100
+      "elapsed_ms": 89
     },
     {
       "url": "https://github.com/yw88075/tvbox/raw/main/dr/js.json",
       "ok": true,
       "sites": 206,
-      "elapsed_ms": 81
+      "elapsed_ms": 166
     },
     {
       "url": "https://github.com/Dong-learn9/TVBox-zyjk/raw/main/tvbox2.json",
@@ -157,71 +151,66 @@
       "url": "https://github.com/liu673cn/box/raw/main/m.json",
       "ok": true,
       "sites": 171,
-      "elapsed_ms": 150
+      "elapsed_ms": 128
     },
     {
       "url": "https://github.com/anaer/Meow/raw/main/meow.json",
       "ok": true,
       "sites": 77,
-      "elapsed_ms": 166
+      "elapsed_ms": 137
     },
     {
       "url": "https://github.allproxy.dpdns.org/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
       "ok": true,
       "sites": 48,
-      "elapsed_ms": 116
+      "elapsed_ms": 112
     },
     {
       "url": "https://6800.kstore.vip/fish.json",
       "ok": true,
       "sites": 101,
-      "elapsed_ms": 543
+      "elapsed_ms": 449
     },
     {
       "url": "https://www.252035.xyz/p/jsm.json",
       "ok": true,
       "sites": 6,
-      "elapsed_ms": 710
+      "elapsed_ms": 3511
     },
     {
       "url": "https://raw.githubusercontent.com/hkuc/public/main/box/ai.json",
       "ok": true,
       "sites": 1,
-      "elapsed_ms": 87
+      "elapsed_ms": 133
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
       "ok": true,
       "sites": 0,
-      "elapsed_ms": 143,
+      "elapsed_ms": 61,
       "live": true
     }
   ],
   "failed": [
     {
-      "url": "http://rihou.cc:555/nzk/nzk0722.json",
-      "error": "<urlopen error timed out>",
-      "elapsed_ms": 10028
-    },
-    {
       "url": "http://home.jundie.top:81/top98.json",
-      "error": "HTTP Error 500: Internal Server Error",
-      "elapsed_ms": 746
+      "error": "<urlopen error [Errno 113] No route to host>",
+      "elapsed_ms": 1060
     },
     {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
-      "error": "<urlopen error [Errno -2] Name or service not known>",
-      "elapsed_ms": 43
+      "url": "http://zhangqun1818.serv00.net/zq/api.json",
+      "error": "<urlopen error timed out>",
+      "elapsed_ms": 10356
     }
   ],
   "summary": {
-    "sites_raw": 2261,
+    "sites_raw": 2242,
     "sites_final": 800,
-    "parses_final": 77,
-    "lives_final": 185,
-    "rules_final": 37,
+    "parses_final": 76,
+    "lives_final": 184,
+    "rules_final": 36,
     "dropped_jar": 304,
-    "dropped_live": 11,
+    "dropped_live": 10,
     "dropped_nsfw": 116,
     "jar_injected": 345,
     "blocklist_added": 0,
@@ -230,7 +219,7 @@
       "excluded_total": 8,
       "excluded_new": 0,
       "revived_ok": 0,
-      "revived_fail": 2
+      "revived_fail": 0
     }
   }
 }
