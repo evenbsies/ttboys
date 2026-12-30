@@ -11598,7 +11598,7 @@
   },
   {
    "name": "CCTV13",
-   "url": "https://live-play.cctvnews.cctv.com/cctv/merge_cctv13_mud.m3u8",
+   "url": "https://live-play.cctvnews.cctv.com/cctv/merge_cctv13.m3u8",
    "type": 0,
    "group": "央视频道",
    "source": "baocaien",
@@ -11934,7 +11934,7 @@
   },
   {
    "name": "仙居三千院酒店-烹饪间 720",
-   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230155/index.m3u8",
+   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230161/index.m3u8",
    "type": 0,
    "group": "其他",
    "source": "F-zyoom",
@@ -12006,7 +12006,7 @@
   },
   {
    "name": "咪咕直播 720",
-   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230248/index.m3u8",
+   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230250/index.m3u8",
    "type": 0,
    "group": "其他",
    "source": "F-zyoom",
@@ -12326,7 +12326,7 @@
   },
   {
    "name": "臻品烘焙面包坊-烘焙区 720",
-   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230187/index.m3u8",
+   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230190/index.m3u8",
    "type": 0,
    "group": "其他",
    "source": "F-zyoom",
@@ -12445,8 +12445,8 @@
    "tier": "1"
   },
   {
-   "name": "东方卫视 576",
-   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229350/index.m3u8",
+   "name": "东方卫视 480",
+   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221227939/index.m3u8",
    "type": 0,
    "group": "卫视",
    "source": "F-zyoom",
@@ -12469,8 +12469,8 @@
    "tier": "1"
   },
   {
-   "name": "北京卫视 576",
-   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229353/index.m3u8",
+   "name": "北京卫视 480",
+   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230437/index.m3u8",
    "type": 0,
    "group": "卫视",
    "source": "F-zyoom",
@@ -12541,8 +12541,8 @@
    "tier": "1"
   },
   {
-   "name": "广东卫视 720",
-   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229088/index.m3u8",
+   "name": "广东卫视 576",
+   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229362/index.m3u8",
    "type": 0,
    "group": "卫视",
    "source": "F-zyoom",
@@ -12637,8 +12637,8 @@
    "tier": "1"
   },
   {
-   "name": "河北卫视 480",
-   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230427/index.m3u8",
+   "name": "河北卫视 576",
+   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229071/index.m3u8",
    "type": 0,
    "group": "卫视",
    "source": "F-zyoom",
@@ -12685,16 +12685,16 @@
    "tier": "1"
   },
   {
-   "name": "湖南卫视 3M1080",
-   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230206/index.m3u8",
+   "name": "湖南卫视 720",
+   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228852/index.m3u8",
    "type": 0,
    "group": "卫视",
    "source": "F-zyoom",
    "tier": "1"
   },
   {
-   "name": "甘肃卫视 480",
-   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230443/index.m3u8",
+   "name": "甘肃卫视 576",
+   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229077/index.m3u8",
    "type": 0,
    "group": "卫视",
    "source": "F-zyoom",
@@ -12717,16 +12717,16 @@
    "tier": "1"
   },
   {
-   "name": "重庆卫视 576",
-   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229061/index.m3u8",
+   "name": "重庆卫视 480",
+   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230436/index.m3u8",
    "type": 0,
    "group": "卫视",
    "source": "F-zyoom",
    "tier": "1"
   },
   {
-   "name": "陕西卫视 576",
-   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229052/index.m3u8",
+   "name": "陕西卫视 480",
+   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230433/index.m3u8",
    "type": 0,
    "group": "卫视",
    "source": "F-zyoom",
@@ -12741,8 +12741,8 @@
    "tier": "1"
   },
   {
-   "name": "黑龙江卫视 480",
-   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228398/index.m3u8",
+   "name": "黑龙江卫视 576",
+   "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229109/index.m3u8",
    "type": 0,
    "group": "卫视",
    "source": "F-zyoom",
@@ -12765,10 +12765,10 @@
    }
   }
  ],
- "update_time": "2026-12-29 04:07:39",
+ "update_time": "2026-12-30 02:26:06",
  "_sources": {
   "indexes": 9,
   "configs_ok": 24,
-  "failed": 1
+  "failed": 0
  }
 }
